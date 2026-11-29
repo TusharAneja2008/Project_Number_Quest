@@ -8,7 +8,7 @@ A console-based number-guessing game written in C for the FOCP-I mini project.
 |------|----------|----------------|
 | Tushar Aneja | 26CSU203 | https://github.com/TusharAneja2008 |
 | Yash Nandal | 26CSU222 |  |
-| Dhairya Tuteja | 26CSU208 |  |
+| Dhairya Tuteja | 26CSU208 | https://github.com/dhairyatuteja  |
 | Pushkar Thakur | 26CSU190 |  |
 | Vineet | 26CSU312 |  |
 
