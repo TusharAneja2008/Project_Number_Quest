@@ -10,9 +10,9 @@ A console-based number-guessing game written in C for the FOCP-I mini project.
 |------|----------|----------------|
 | Tushar Aneja | 26CSU203 | https://github.com/TusharAneja2008 |
 | Yash Nandal | 26CSU222 | https://github.com/<yash-username> |
-| Dhairya Tuteja | 26CSU208 | https://github.com/<dhairya-username> |
-| Pushkar Thakur | 26CSU190 | https://github.com/<pushkar-username> |
-| Vineet | 26CSU312 | https://github.com/<vineet-username> |
+| Dhairya Tuteja | 26CSU208 | https://github.com/dhairyatuteja |
+| Pushkar Thakur | 26CSU190 | https://github.com/pushkar26csu190-wq |
+| Vineet | 26CSU312 | https://github.com/26vineet2007 |
 
 ## Description
 The computer picks a secret number and the player tries to guess it within a
