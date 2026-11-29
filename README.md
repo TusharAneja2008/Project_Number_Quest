@@ -4,8 +4,6 @@ A console-based number-guessing game written in C for the FOCP-I mini project.
 
 ## Team: lolstars
 
-## Team: lolstars
-
 | Name | Roll No. | GitHub Profile |
 |------|----------|----------------|
 | Tushar Aneja | 26CSU203 | https://github.com/TusharAneja2008 |
