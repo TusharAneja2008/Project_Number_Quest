@@ -2,13 +2,17 @@
 
 A console-based number-guessing game written in C for the FOCP-I mini project.
 
-**Team members:**
-- Tushar Aneja 26CSU203
-- YASH NANDAL 26CSU222
-- DHAIRYA TUTEJA 26CSU208
-- PUSHKAR THAKUR 26CSU190
-- vineet 26csu312
+## Team: lolstars
 
+## Team: lolstars
+
+| Name | Roll No. | GitHub Profile |
+|------|----------|----------------|
+| Tushar Aneja | 26CSU203 | https://github.com/TusharAneja2008 |
+| Yash Nandal | 26CSU222 | https://github.com/<yash-username> |
+| Dhairya Tuteja | 26CSU208 | https://github.com/<dhairya-username> |
+| Pushkar Thakur | 26CSU190 | https://github.com/<pushkar-username> |
+| Vineet | 26CSU312 | https://github.com/<vineet-username> |
 
 ## Description
 The computer picks a secret number and the player tries to guess it within a
